@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.DS_Store
+report.md
+
+# Local knowledge files that may contain copyrighted or personal information
+knowledge/Chapter 12-13 -  Instruction Sets & Addressing Modes.pdf
+knowledge/user_information.txt
