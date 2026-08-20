@@ -56,12 +56,6 @@ the agent configuration in `agents/helpful_assistant.jsonc`. Replace the local
 files with your own sources when adapting the project, while keeping the paths
 in the configuration synchronized.
 
-The knowledge files are ignored by Git because the text file contains personal
-information and the PDF may be copyrighted course material. If either file is
-already tracked by Git, adding it to `.gitignore` will not remove it from the
-repository; remove it from tracking separately with `git rm --cached` before
-committing, without deleting your local copy.
-
 ## Configuration
 
 - `crew.jsonc` defines the crew, task, sequential process, and embedding model.
